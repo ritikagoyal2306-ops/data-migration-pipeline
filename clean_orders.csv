@@ -1,0 +1,8 @@
+id,customer_name,region,order_date,amount,status
+ORD001,Ritika Goyal,north,2024-01-20,1200.0,pending
+ORD002,Amit Shah,south,2024-02-05,850.5,completed
+ORD003,Priya Mehta,east,2024-03-15,3400.0,cancelled
+ORD005,Sneha Iyer,north,2024-04-22,920.0,completed
+ORD006,,south,2024-05-10,1750.0,pending
+ORD007,Karan Bose,east,2024-06-30,640.75,cancelled
+ORD008,Meena Pillai,north,2024-07-14,2100.0,completed

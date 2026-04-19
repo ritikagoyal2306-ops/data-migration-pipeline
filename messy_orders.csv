@@ -1,0 +1,9 @@
+order_id,cust_nm,ord_dt,amt,status_cd,region
+ORD001,Ritika Goyal,20-Jan-24,$1200.00,P,NORTH
+ORD002,Amit Shah,05-Feb-24,$850.50,C,south
+ORD003,Priya Mehta,15-Mar-24,$3400.00,X, East
+ORD004,Rahul Verma,,,H,WEST
+ORD005,Sneha Iyer,22-Apr-24,$920.00,C,north
+ORD006,,10-May-24,$1750.00,P,SOUTH
+ORD007,Karan Bose,30-Jun-24,$640.75,X,east
+ORD008,Meena Pillai,14-Jul-24,$2100.00,C, NORTH
